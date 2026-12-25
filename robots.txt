@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://gimpoprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:21773d47ed07d8b10fb78697e02738386adc34b2e268eae86ed83d4134718cb3:eTPF54DGjhfRYhIYZmI2MQ==
